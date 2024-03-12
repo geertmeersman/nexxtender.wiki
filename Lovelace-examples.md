@@ -1,5 +1,7 @@
 # Here you will find some lovelace examples
 
+Thanks @tderoy for the documentation
+
 ## Dynamic Button Picture Elements for Nexxtender Charging
 
 ![eco-private.png](materials/documentation/images/eco-private.png)
